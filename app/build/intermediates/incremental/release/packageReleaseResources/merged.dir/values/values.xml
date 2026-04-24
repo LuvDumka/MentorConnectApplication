@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FF0A0A1A</color>
+    <color name="error">#FFFF6B6B</color>
+    <color name="on_surface">#FFE8E6F0</color>
+    <color name="primary">#FF6C63FF</color>
+    <color name="secondary">#FF00D2FF</color>
+    <color name="surface">#FF0F0F23</color>
+    <string name="app_name">MentorConnect</string>
+    <string name="available_slots">Available Time Slots</string>
+    <string name="book_session">Book a Session</string>
+    <string name="choose_role">Choose Your Role</string>
+    <string name="confirm_booking">Confirm Booking</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="email">Email</string>
+    <string name="full_name">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">980923109232</string>
+    <string name="google_api_key" translatable="false">AIzaSyBuknUOOXiT6yMldvOZDSbLztdFVlCQYkU</string>
+    <string name="google_app_id" translatable="false">1:980923109232:android:86183265948e7faa3149b5</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBuknUOOXiT6yMldvOZDSbLztdFVlCQYkU</string>
+    <string name="google_storage_bucket" translatable="false">mentorconnect-1dff1.firebasestorage.app</string>
+    <string name="i_am_mentee">I\'m a Mentee</string>
+    <string name="i_am_mentor">I\'m a Mentor</string>
+    <string name="join_call">Join Call</string>
+    <string name="mentor_connect_tagline">Connect. Learn. Grow.</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="password">Password</string>
+    <string name="profile">Profile</string>
+    <string name="project_id" translatable="false">mentorconnect-1dff1</string>
+    <string name="recently_joined">Recently Joined</string>
+    <string name="select_date">Select Date</string>
+    <string name="send">Send</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="top_mentors">Top Rated Mentors</string>
+    <string name="type_message">Type a message…</string>
+    <string name="upcoming_sessions">Upcoming Sessions</string>
+    <style name="Theme.MentorConnect" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.mentorconnect.app-debug-72:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.mentorconnect.app-main-74:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mentorconnect.app-debug-72:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.mentorconnect.app-main-74:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

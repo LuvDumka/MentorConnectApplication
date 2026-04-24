@@ -1,0 +1,527 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.mentorconnect"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="android.permission.CAMERA" />
+14-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:8:5-65
+14-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:8:22-62
+15    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+15-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:9:5-71
+15-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:9:22-68
+16    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+16-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:10:5-80
+16-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:10:22-77
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:11:5-77
+17-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:11:22-74
+18    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+18-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:12:5-79
+18-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:12:22-76
+19    <uses-permission android:name="android.permission.WAKE_LOCK" />
+19-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:13:5-68
+19-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:13:22-65
+20
+21    <uses-feature
+21-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:15:5-85
+22        android:name="android.hardware.camera"
+22-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:15:19-57
+23        android:required="false" />
+23-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:15:58-82
+24    <uses-feature
+24-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:16:5-95
+25        android:name="android.hardware.camera.autofocus"
+25-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:16:19-67
+26        android:required="false" />
+26-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:16:68-92
+27
+28    <!-- Required by older versions of Google Play services to create IID tokens -->
+29    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+29-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:26:5-82
+29-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:26:22-79
+30    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+30-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\2c1b57f90e012ead426e21d023f2442d\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+30-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\2c1b57f90e012ead426e21d023f2442d\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+31
+32    <permission
+32-->[androidx.core:core:1.13.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\36a6cd99df7b2114ce71b0405e6804a4\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+33        android:name="com.mentorconnect.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+33-->[androidx.core:core:1.13.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\36a6cd99df7b2114ce71b0405e6804a4\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+34        android:protectionLevel="signature" />
+34-->[androidx.core:core:1.13.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\36a6cd99df7b2114ce71b0405e6804a4\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+35
+36    <uses-permission android:name="com.mentorconnect.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+36-->[androidx.core:core:1.13.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\36a6cd99df7b2114ce71b0405e6804a4\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+36-->[androidx.core:core:1.13.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\36a6cd99df7b2114ce71b0405e6804a4\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+37
+38    <application
+38-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:18:5-60:19
+39        android:name="com.mentorconnect.MentorConnectApp"
+39-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:19:9-41
+40        android:allowBackup="true"
+40-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:20:9-35
+41        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+41-->[androidx.core:core:1.13.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\36a6cd99df7b2114ce71b0405e6804a4\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+42        android:extractNativeLibs="false"
+43        android:icon="@mipmap/ic_launcher"
+43-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:21:9-43
+44        android:label="@string/app_name"
+44-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:22:9-41
+45        android:roundIcon="@mipmap/ic_launcher_round"
+45-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:23:9-54
+46        android:supportsRtl="true"
+46-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:24:9-35
+47        android:theme="@style/Theme.MentorConnect"
+47-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:25:9-51
+48        android:usesCleartextTraffic="true" >
+48-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:26:9-44
+49        <activity
+49-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:29:9-38:20
+50            android:name="com.mentorconnect.MainActivity"
+50-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:30:13-41
+51            android:exported="true"
+51-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:31:13-36
+52            android:theme="@style/Theme.MentorConnect"
+52-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:32:13-55
+53            android:windowSoftInputMode="adjustResize" >
+53-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:33:13-55
+54            <intent-filter>
+54-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:34:13-37:29
+55                <action android:name="android.intent.action.MAIN" />
+55-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:35:17-69
+55-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:35:25-66
+56
+57                <category android:name="android.intent.category.LAUNCHER" />
+57-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:36:17-77
+57-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:36:27-74
+58            </intent-filter>
+59        </activity>
+60
+61        <!-- Video Call Activity (WebView-based Jitsi) -->
+62        <activity
+62-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:41:9-44:58
+63            android:name="com.mentorconnect.presentation.screens.videocall.VideoCallActivity"
+63-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:42:13-77
+64            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+64-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:43:13-91
+65            android:theme="@style/Theme.MentorConnect" />
+65-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:44:13-55
+66
+67        <!-- FCM Service -->
+68        <service
+68-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:47:9-53:19
+69            android:name="com.mentorconnect.data.service.MentorConnectMessagingService"
+69-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:48:13-71
+70            android:exported="false" >
+70-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:49:13-37
+71            <intent-filter>
+71-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:50:13-52:29
+72                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+72-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:51:17-78
+72-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:51:25-75
+73            </intent-filter>
+74        </service>
+75
+76        <!-- Notification Channel -->
+77        <meta-data
+77-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:56:9-58:54
+78            android:name="com.google.firebase.messaging.default_notification_channel_id"
+78-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:57:13-89
+79            android:value="mentor_connect_channel" />
+79-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:58:13-51
+80
+81        <service
+81-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c7547815bdcea17beda4d45ec2a8d7db\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:8:9-14:19
+82            android:name="com.google.firebase.components.ComponentDiscoveryService"
+82-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c7547815bdcea17beda4d45ec2a8d7db\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:9:13-84
+83            android:directBootAware="true"
+83-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+84            android:exported="false" >
+84-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c7547815bdcea17beda4d45ec2a8d7db\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:10:13-37
+85            <meta-data
+85-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c7547815bdcea17beda4d45ec2a8d7db\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:11:13-13:85
+86                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+86-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c7547815bdcea17beda4d45ec2a8d7db\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:12:17-119
+87                android:value="com.google.firebase.components.ComponentRegistrar" />
+87-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c7547815bdcea17beda4d45ec2a8d7db\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:13:17-82
+88            <meta-data
+88-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:69:13-71:85
+89                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+89-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:70:17-109
+90                android:value="com.google.firebase.components.ComponentRegistrar" />
+90-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:71:17-82
+91            <meta-data
+91-->[com.google.firebase:firebase-firestore-ktx:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\a97bffcb3d8fc00268788b4f1daa6b7b\transformed\firebase-firestore-ktx-25.1.0\AndroidManifest.xml:12:13-14:85
+92                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+92-->[com.google.firebase:firebase-firestore-ktx:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\a97bffcb3d8fc00268788b4f1daa6b7b\transformed\firebase-firestore-ktx-25.1.0\AndroidManifest.xml:13:17-129
+93                android:value="com.google.firebase.components.ComponentRegistrar" />
+93-->[com.google.firebase:firebase-firestore-ktx:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\a97bffcb3d8fc00268788b4f1daa6b7b\transformed\firebase-firestore-ktx-25.1.0\AndroidManifest.xml:14:17-82
+94            <meta-data
+94-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\10eeeb982ece23c321d3acb1ff2cf8c3\transformed\firebase-firestore-25.1.0\AndroidManifest.xml:17:13-19:85
+95                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+95-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\10eeeb982ece23c321d3acb1ff2cf8c3\transformed\firebase-firestore-25.1.0\AndroidManifest.xml:18:17-122
+96                android:value="com.google.firebase.components.ComponentRegistrar" />
+96-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\10eeeb982ece23c321d3acb1ff2cf8c3\transformed\firebase-firestore-25.1.0\AndroidManifest.xml:19:17-82
+97            <meta-data
+97-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\10eeeb982ece23c321d3acb1ff2cf8c3\transformed\firebase-firestore-25.1.0\AndroidManifest.xml:20:13-22:85
+98                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+98-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\10eeeb982ece23c321d3acb1ff2cf8c3\transformed\firebase-firestore-25.1.0\AndroidManifest.xml:21:17-111
+99                android:value="com.google.firebase.components.ComponentRegistrar" />
+99-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\10eeeb982ece23c321d3acb1ff2cf8c3\transformed\firebase-firestore-25.1.0\AndroidManifest.xml:22:17-82
+100            <meta-data
+100-->[com.google.firebase:firebase-messaging-ktx:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\5c352fefbd8be66303ee266244dd4e3e\transformed\firebase-messaging-ktx-24.0.2\AndroidManifest.xml:26:13-28:85
+101                android:name="com.google.firebase.components:com.google.firebase.messaging.ktx.FirebaseMessagingLegacyRegistrar"
+101-->[com.google.firebase:firebase-messaging-ktx:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\5c352fefbd8be66303ee266244dd4e3e\transformed\firebase-messaging-ktx-24.0.2\AndroidManifest.xml:27:17-129
+102                android:value="com.google.firebase.components.ComponentRegistrar" />
+102-->[com.google.firebase:firebase-messaging-ktx:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\5c352fefbd8be66303ee266244dd4e3e\transformed\firebase-messaging-ktx-24.0.2\AndroidManifest.xml:28:17-82
+103            <meta-data
+103-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:57:13-59:85
+104                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+104-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:58:17-122
+105                android:value="com.google.firebase.components.ComponentRegistrar" />
+105-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:59:17-82
+106            <meta-data
+106-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:60:13-62:85
+107                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+107-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:61:17-119
+108                android:value="com.google.firebase.components.ComponentRegistrar" />
+108-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:62:17-82
+109            <meta-data
+109-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8412f735da1c1b89637f735db6987655\transformed\firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+110                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+110-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8412f735da1c1b89637f735db6987655\transformed\firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8412f735da1c1b89637f735db6987655\transformed\firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
+112            <meta-data
+112-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8412f735da1c1b89637f735db6987655\transformed\firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+113                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+113-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8412f735da1c1b89637f735db6987655\transformed\firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8412f735da1c1b89637f735db6987655\transformed\firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
+115            <meta-data
+115-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\48772ef165c3974371e18e4617e59557\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+116                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+116-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\48772ef165c3974371e18e4617e59557\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+117                android:value="com.google.firebase.components.ComponentRegistrar" />
+117-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\48772ef165c3974371e18e4617e59557\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+118            <meta-data
+118-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+119                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+119-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+120                android:value="com.google.firebase.components.ComponentRegistrar" />
+120-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+121            <meta-data
+121-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8c8e207477cdd3834a62ad174fa1dc74\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+122                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+122-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8c8e207477cdd3834a62ad174fa1dc74\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+123                android:value="com.google.firebase.components.ComponentRegistrar" />
+123-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\8c8e207477cdd3834a62ad174fa1dc74\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+124        </service>
+125
+126        <activity
+126-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:29:9-46:20
+127            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+127-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:30:13-80
+128            android:excludeFromRecents="true"
+128-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:31:13-46
+129            android:exported="true"
+129-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:32:13-36
+130            android:launchMode="singleTask"
+130-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:33:13-44
+131            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+131-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:34:13-72
+132            <intent-filter>
+132-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:35:13-45:29
+133                <action android:name="android.intent.action.VIEW" />
+133-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+133-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+134
+135                <category android:name="android.intent.category.DEFAULT" />
+135-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+135-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+136                <category android:name="android.intent.category.BROWSABLE" />
+136-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+136-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+137
+138                <data
+138-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+139                    android:host="firebase.auth"
+139-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+140                    android:path="/"
+140-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+141                    android:scheme="genericidp" />
+141-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+142            </intent-filter>
+143        </activity>
+144        <activity
+144-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:47:9-64:20
+145            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+145-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:48:13-79
+146            android:excludeFromRecents="true"
+146-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:49:13-46
+147            android:exported="true"
+147-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:50:13-36
+148            android:launchMode="singleTask"
+148-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:51:13-44
+149            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+149-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:52:13-72
+150            <intent-filter>
+150-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:53:13-63:29
+151                <action android:name="android.intent.action.VIEW" />
+151-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+151-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+152
+153                <category android:name="android.intent.category.DEFAULT" />
+153-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+153-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+154                <category android:name="android.intent.category.BROWSABLE" />
+154-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+154-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+155
+156                <data
+156-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+157                    android:host="firebase.auth"
+157-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+158                    android:path="/"
+158-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+159                    android:scheme="recaptcha" />
+159-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\44155f985c9193ce8ea531b98f126f51\transformed\firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+160            </intent-filter>
+161        </activity>
+162
+163        <service
+163-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+164            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+164-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+165            android:enabled="true"
+165-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+166            android:exported="false" >
+166-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+167            <meta-data
+167-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+168                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+168-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+169                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+169-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+170        </service>
+171
+172        <activity
+172-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+173            android:name="androidx.credentials.playservices.HiddenActivity"
+173-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+174            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+174-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+175            android:enabled="true"
+175-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+176            android:exported="false"
+176-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+177            android:fitsSystemWindows="true"
+177-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+178            android:theme="@style/Theme.Hidden" >
+178-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\c0e6a3b60ff7bd6f56bb83cb99418ee8\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+179        </activity>
+180        <activity
+180-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:23:9-27:75
+181            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+181-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:24:13-93
+182            android:excludeFromRecents="true"
+182-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:25:13-46
+183            android:exported="false"
+183-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:26:13-37
+184            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+184-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:27:13-72
+185        <!--
+186            Service handling Google Sign-In user revocation. For apps that do not integrate with
+187            Google Sign-In, this service will never be started.
+188        -->
+189        <service
+189-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:33:9-37:51
+190            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+190-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:34:13-89
+191            android:exported="true"
+191-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:35:13-36
+192            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+192-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:36:13-107
+193            android:visibleToInstantApps="true" />
+193-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\80f3992b6abebaf60d199ec7eae89f09\transformed\play-services-auth-21.2.0\AndroidManifest.xml:37:13-48
+194
+195        <receiver
+195-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:29:9-40:20
+196            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+196-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:30:13-78
+197            android:exported="true"
+197-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:31:13-36
+198            android:permission="com.google.android.c2dm.permission.SEND" >
+198-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:32:13-73
+199            <intent-filter>
+199-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:33:13-35:29
+200                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+200-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:34:17-81
+200-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:34:25-78
+201            </intent-filter>
+202
+203            <meta-data
+203-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:37:13-39:40
+204                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+204-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:38:17-92
+205                android:value="true" />
+205-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:39:17-37
+206        </receiver>
+207        <!--
+208             FirebaseMessagingService performs security checks at runtime,
+209             but set to not exported to explicitly avoid allowing another app to call it.
+210        -->
+211        <service
+211-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:46:9-53:19
+212            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+212-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:47:13-82
+213            android:directBootAware="true"
+213-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:48:13-43
+214            android:exported="false" >
+214-->[com.google.firebase:firebase-messaging:24.0.2] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ceb301f47737fa34fed36a853523aabb\transformed\firebase-messaging-24.0.2\AndroidManifest.xml:49:13-37
+215            <intent-filter android:priority="-500" >
+215-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:50:13-52:29
+216                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+216-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:51:17-78
+216-->C:\Users\ASUS\Downloads\new\app\src\main\AndroidManifest.xml:51:25-75
+217            </intent-filter>
+218        </service>
+219
+220        <activity
+220-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ab2e22437ed9b293c54b5bd553bfd029\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+221            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+221-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ab2e22437ed9b293c54b5bd553bfd029\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+222            android:exported="false"
+222-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ab2e22437ed9b293c54b5bd553bfd029\transformed\play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+223            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+223-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\ab2e22437ed9b293c54b5bd553bfd029\transformed\play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+224
+225        <provider
+225-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+226            android:name="com.google.firebase.provider.FirebaseInitProvider"
+226-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+227            android:authorities="com.mentorconnect.firebaseinitprovider"
+227-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+228            android:directBootAware="true"
+228-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+229            android:exported="false"
+229-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+230            android:initOrder="100" />
+230-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\4d54c36968b11925475a53202adfd9e5\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+231        <provider
+231-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cd436e7df42a52a4012bb63a6861bffe\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+232            android:name="androidx.startup.InitializationProvider"
+232-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cd436e7df42a52a4012bb63a6861bffe\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+233            android:authorities="com.mentorconnect.androidx-startup"
+233-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cd436e7df42a52a4012bb63a6861bffe\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+234            android:exported="false" >
+234-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cd436e7df42a52a4012bb63a6861bffe\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+235            <meta-data
+235-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cd436e7df42a52a4012bb63a6861bffe\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+236                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+236-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cd436e7df42a52a4012bb63a6861bffe\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+237                android:value="androidx.startup" />
+237-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cd436e7df42a52a4012bb63a6861bffe\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+238            <meta-data
+238-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cea36903b1f68bcbf3e5ef870f6347bd\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:29:13-31:52
+239                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+239-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cea36903b1f68bcbf3e5ef870f6347bd\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:30:17-78
+240                android:value="androidx.startup" />
+240-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\cea36903b1f68bcbf3e5ef870f6347bd\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:31:17-49
+241            <meta-data
+241-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+242                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+242-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+243                android:value="androidx.startup" />
+243-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+244        </provider>
+245
+246        <meta-data
+246-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\f1c1a2cac2d5a6476bc68ca8cdce3127\transformed\play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+247            android:name="com.google.android.gms.version"
+247-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\f1c1a2cac2d5a6476bc68ca8cdce3127\transformed\play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+248            android:value="@integer/google_play_services_version" />
+248-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\f1c1a2cac2d5a6476bc68ca8cdce3127\transformed\play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+249
+250        <receiver
+250-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+251            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+251-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+252            android:directBootAware="false"
+252-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+253            android:enabled="true"
+253-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+254            android:exported="true"
+254-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+255            android:permission="android.permission.DUMP" >
+255-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+256            <intent-filter>
+256-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+257                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+257-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+257-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+258            </intent-filter>
+259            <intent-filter>
+259-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+260                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+260-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+260-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+261            </intent-filter>
+262            <intent-filter>
+262-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+263                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+263-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+263-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+264            </intent-filter>
+265            <intent-filter>
+265-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+266                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+266-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+266-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\63c44f37aa5f7082ecb26f55ba8fc1a4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+267            </intent-filter>
+268        </receiver>
+269
+270        <service
+270-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\47b1f14a116dd64e05cd28a19d36fdf3\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+271            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+271-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\47b1f14a116dd64e05cd28a19d36fdf3\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+272            android:exported="false" >
+272-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\47b1f14a116dd64e05cd28a19d36fdf3\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+273            <meta-data
+273-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\47b1f14a116dd64e05cd28a19d36fdf3\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+274                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+274-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\47b1f14a116dd64e05cd28a19d36fdf3\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+275                android:value="cct" />
+275-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\47b1f14a116dd64e05cd28a19d36fdf3\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+276        </service>
+277        <service
+277-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\668b98bcc109eccc4be84bab07d565ac\transformed\transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+278            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+278-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\668b98bcc109eccc4be84bab07d565ac\transformed\transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+279            android:exported="false"
+279-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\668b98bcc109eccc4be84bab07d565ac\transformed\transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+280            android:permission="android.permission.BIND_JOB_SERVICE" >
+280-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\668b98bcc109eccc4be84bab07d565ac\transformed\transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+281        </service>
+282
+283        <receiver
+283-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\668b98bcc109eccc4be84bab07d565ac\transformed\transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+284            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+284-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\668b98bcc109eccc4be84bab07d565ac\transformed\transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+285            android:exported="false" />
+285-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ASUS\Desktop\KumaonMessengerLuv\caches\transforms-4\668b98bcc109eccc4be84bab07d565ac\transformed\transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+286    </application>
+287
+288</manifest>
